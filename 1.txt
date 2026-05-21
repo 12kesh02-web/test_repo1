@@ -2,3 +2,5 @@ test case1
 Test case title: some title
 Steps to reoroduce: 1,2,3,
 info about test case2
+test case3
+
